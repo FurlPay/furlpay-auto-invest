@@ -1,5 +1,8 @@
 # @furlpay/auto-invest
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![USDC](https://img.shields.io/badge/USDC-2775CA?style=flat-square)
+
 Automated **dollar-cost averaging (DCA)** for [FurlPay](https://furlpay.com) —
 _"buy $10 of VOO every Monday with USDC."_ Schedule recurring, stablecoin-funded
 stock/ETF/crypto buys; a runner decides what's due and places the orders.
